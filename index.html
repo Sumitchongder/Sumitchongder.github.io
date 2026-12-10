@@ -2,778 +2,721 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sumit Tapas Chongder — Quantum Computing Researcher</title>
-<meta name="description" content="Sumit Tapas Chongder — Quantum Technologies researcher at IIT Jodhpur. Quantum error correction, QRNG, QKD, and hardware-aware quantum compilation.">
-<meta name="theme-color" content="#090c13">
-<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumit Tapas Chongder | Quantum Engineer, Quantum Error Correction &amp; Quantum Security</title>
+<meta name="description" content="Sumit Tapas Chongder: quantum engineer and M.Tech Quantum Technologies candidate at IIT Jodhpur. Surface-code decoding, hardware-aware compilation, error mitigation on IBM Quantum hardware, QKD and post-quantum cryptography. IBM Qiskit Advocate [Tier 02].">
+<meta name="author" content="Sumit Tapas Chongder">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://sumitchongder.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sumit Tapas Chongder | Quantum Engineer">
+<meta property="og:description" content="Quantum error correction, hardware-aware compilation and quantum security. M.Tech Quantum Technologies, IIT Jodhpur. IBM Qiskit Advocate [Tier 02].">
+<meta property="og:url" content="https://sumitchongder.github.io/">
+<meta property="og:image" content="https://sumitchongder.github.io/assets/sumit-photo.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E1726'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23ffffff'%3E%CF%88%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sumit Tapas Chongder",
+  "jobTitle": "Quantum Engineer",
+  "url": "https://sumitchongder.github.io/",
+  "image": "https://sumitchongder.github.io/assets/sumit-photo.jpg",
+  "email": "mailto:sumitchongder960@gmail.com",
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Jodhpur"},
+    {"@type": "CollegeOrUniversity", "name": "MIT Art, Design and Technology University"}
+  ],
+  "knowsAbout": ["Quantum error correction", "Surface code decoding", "Quantum compilation", "Quantum error mitigation", "Quantum key distribution", "Post-quantum cryptography", "Qiskit"],
+  "sameAs": [
+    "https://github.com/Sumitchongder",
+    "https://www.linkedin.com/in/sumit-chongder/",
+    "https://scholar.google.com/citations?user=2d91JncAAAAJ&hl=en"
+  ]
+}
+</script>
 </head>
 <body>
 
-<div class="grain"></div>
-<div class="cursor-glow" id="cursorGlow"></div>
-<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
-<defs>
+<a class="skip" href="#main">Skip to content</a>
 
-<symbol id="icon-atom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></g></symbol>
-
-<symbol id="icon-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 6 2 12 8 18"/><polyline points="16 6 22 12 16 18"/></g></symbol>
-
-<symbol id="icon-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></g></symbol>
-
-<symbol id="icon-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7 18a4.5 4.5 0 0 1-.4-8.98A5.5 5.5 0 0 1 17.2 8.1 4 4 0 0 1 17 18H7Z"/></symbol>
-
-<symbol id="icon-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor" stroke="none"/></g></symbol>
-
-<symbol id="icon-flask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 2h6M10 2v6.5L4.5 18a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 8.5V2M7 15h10"/></symbol>
-
-<symbol id="icon-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
-
-<symbol id="icon-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 2 6a2 2 0 0 1 2-2Z"/></symbol>
-
-<symbol id="icon-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M7.5 10.5v6M7.5 7.7v.1M11.5 16.5v-3.4c0-1.4 1-2.4 2.2-2.4 1.2 0 2 .9 2 2.4v3.4"/></g></symbol>
-
-<symbol id="icon-github" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.4c0-1 .1-1.4-.5-2 2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.9 5.4 3.2 5.4 3.2a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.6c0 4.7 2.8 5.7 5.5 6-.4.4-.4 1-.4 1.6V21"/></symbol>
-
-<symbol id="icon-scholar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="m12 3 10 6-10 6L2 9l10-6ZM6 11.5V17c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></symbol>
-
-<symbol id="icon-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></g></symbol>
-
-<symbol id="icon-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.7 6.5L12 17.5l5.2 2.5-1.7-6.5"/></g></symbol>
-
-<symbol id="icon-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></g></symbol>
-
-<symbol id="icon-grad" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="m2 9 10-5 10 5-10 5L2 9Zm5 3v5c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5v-5"/></symbol>
-
-<symbol id="icon-briefcase" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5M3 12.5h18"/></g></symbol>
-
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.4c0-1 .1-1.4-.5-2 2.7-.3 5.5-1.3 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.9 5.4 3.2 5.4 3.2a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.6c0 4.7 2.8 5.7 5.5 6-.4.4-.4 1-.4 1.6V21"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M7.5 10.5v6M7.5 7.7v.1M11.5 16.5v-3.4c0-1.4 1-2.4 2.2-2.4 1.2 0 2 .9 2 2.4v3.4"/></g></symbol>
+  <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m12 3 10 6-10 6L2 9l10-6ZM6 11.5V17c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 2 6a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></g></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-meter" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="1.5" y="1.5" width="29" height="29" rx="3" fill="#fff"/><path d="M7 21a9 9 0 0 1 18 0"/><path d="M16 21 22 11"/></g></symbol>
 </svg>
 
-
-<nav id="navbar">
-  <a href="#top" class="nav-mark"><span class="nav-mark-ring"></span>SC</a>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#about">About</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#ip">IP &amp; Patents</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact" class="nav-cta">Contact</a></li>
-  </ul>
-</nav>
-
-<header id="top" class="hero">
-  <canvas id="waveCanvas"></canvas>
-  <div class="hero-orb orb-1"></div>
-  <div class="hero-orb orb-2"></div>
-  <div class="hero-inner">
-
-    <div class="avatar-wrap">
-      <div class="avatar-ring"></div>
-      <img class="avatar" src="assets/sumit-photo.jpg" alt="Sumit Tapas Chongder">
-      <span class="status-dot" title="Open to opportunities"></span>
-    </div>
-
-    <p class="eyebrow">|ψ⟩ = α|0⟩ + β|1⟩ — Quantum Technologies, IIT Jodhpur</p>
-    <h1>Sumit Tapas<br><span class="accent">Chongder</span></h1>
-    <p class="role-line">Quantum Engineer <span class="dot-sep">·</span> IBM Qiskit Advocate [Tier 02] <span class="dot-sep">·</span> M.Tech Quantum Technologies, IIT Jodhpur</p>
-    <p class="hero-sub">I engineer fault-tolerant quantum systems from hardware-aware error correction and neural decoders to QRNG entropy pipelines and post-quantum cryptography. Open to Quantum Engineering &amp; QPU software roles.</p>
-
-    <div class="hero-actions">
-      <a href="#projects" class="btn btn-primary magnetic">Explore My Work</a>
-      <a href="assets/Sumit_Tapas_Chongder_CV.pdf" class="btn btn-ghost magnetic" download><svg class="icon" width="16" height="16"><use href="#icon-download"/></svg>Download CV</a>
-    </div>
-
-    <div class="hero-links">
-      <a href="https://github.com/Sumitchongder" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" width="18" height="18"><use href="#icon-github"/></svg><span>GitHub</span></a>
-      <a href="https://www.linkedin.com/in/sumit-chongder/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" width="18" height="18"><use href="#icon-linkedin"/></svg><span>LinkedIn</span></a>
-      <a href="https://scholar.google.com/citations?user=2d91JncAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><svg class="icon" width="18" height="18"><use href="#icon-scholar"/></svg><span>Scholar</span></a>
-      <a href="mailto:sumitchongder960@gmail.com" aria-label="Email"><svg class="icon" width="18" height="18"><use href="#icon-mail"/></svg><span>Email</span></a>
-    </div>
-
-    <div class="hero-badges">
-      <span class="hero-badge">🏆 1st Place — Qiskit Fall Fest 2026 & 2025</span>
-      <span class="hero-badge">🌍 Top 46 Worldwide — MIT iQuHack 2026</span>
-      <span class="hero-badge">📜 11 Granted IP Registrations</span>
-    </div>
-
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Sumit Tapas Chongder, back to top">Sumit Chongder</a>
+    <nav aria-label="Sections">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#recognition">Recognition</a></li>
+        <li><a href="#ip">IP</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small btn-ink nav-cv" href="assets/Sumit_Tapas_Chongder_CV.pdf" download><svg width="15" height="15" aria-hidden="true"><use href="#i-download"/></svg>CV</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks"><span class="sr">Menu</span><span class="bar"></span><span class="bar"></span></button>
   </div>
-  <div class="scroll-cue"><span></span>scroll</div>
 </header>
 
-<main>
+<main id="main">
 
-<section id="about" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-atom"/></svg>
-    <span class="tag">01</span>
-    <h2>About</h2>
-  </div>
-  <div class="about-grid">
-    <p class="lead">I'm a Master of Technology candidate in <strong>Quantum Technologies at IIT Jodhpur</strong> (CGPA 9.25, rank holder), working across quantum error correction, quantum random number generation, and hardware-aware compilation for early fault-tolerant systems. My research sits at the intersection of quantum information theory and applied machine learning, building calibrated, latency-constrained systems that hold up under real device noise, not just simulation.</p>
-    <p class="lead">I completed my <strong>Summer Research Internship at QNu Labs</strong>, building ML pipelines to attribute and benchmark randomness sources (PRNG/TRNG/QRNG), and served as a <strong>Mentor with QWorld's QIntern 2026</strong> program on quantum federated unlearning. I served as a <strong>Mentor for the quantum error-correction project team of 5 interns</strong> for the <strong>Pan-African Quantum Consortium (PAQC) Challenge</strong> and hold <strong>11 granted Indian IP registrations</strong> spanning post-quantum cryptography, QKD, quantum hyperspectral imaging, and federated learning. I'm a selected <strong>IBM Qiskit Advocate</strong> and served as a <strong>Mentor in the IBM Quantum Global Summer School 2026</strong>.</p>
-    <div class="stat-row">
-      <div class="stat"><svg class="icon stat-icon" width="22" height="22"><use href="#icon-flask"/></svg><span class="stat-num" data-count="10">0</span><span class="stat-label">Research Publications &amp; Preprints</span></div>
-      <div class="stat"><svg class="icon stat-icon" width="22" height="22"><use href="#icon-lock"/></svg><span class="stat-num" data-count="11">0</span><span class="stat-label">Granted IP Registrations</span></div>
-      <div class="stat"><svg class="icon stat-icon" width="22" height="22"><use href="#icon-grad"/></svg><span class="stat-num" data-count="9.25" data-decimal="true">0</span><span class="stat-label">IITJ M.Tech CGPA</span></div>
-      <div class="stat"><svg class="icon stat-icon" width="22" height="22"><use href="#icon-github"/></svg><span class="stat-num" data-count="30">0</span><span class="stat-label">Public GitHub Repositories</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="education" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-grad"/></svg>
-    <span class="tag">02</span>
-    <h2>Education</h2>
-  </div>
-  <div class="timeline">
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Jul 2025 – Jun 2027</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/iitj_logo.jpg" alt="IIT Jodhpur Logo" height="30"/>
-        </span>
-        <h3>
-          M.Tech, Quantum Technologies 
-          <span class="tl-org">· Indian Institute of Technology, Jodhpur</span>
-        </h3>
-        <!--span class="org-badge">IITJ</span><h3>M.Tech, Quantum Technologies <span class="tl-org">· Indian Institute of Technology, Jodhpur</span></h3>-->
-        <ul><li>CGPA 9.25 — Rank Holder</li></ul>
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Open to quantum engineering and QPU software roles</p>
+      <h1>Sumit Tapas Chongder</h1>
+      <p class="hero-lede">I build the software that makes noisy quantum hardware dependable: surface-code decoders, hardware-aware compilation, error mitigation on IBM Quantum processors, and quantum-secure communication.</p>
+      <ul class="hero-facts">
+        <li>M.Tech, Quantum Technologies, <strong>IIT Jodhpur</strong>. CGPA 9.25, rank holder</li>
+        <li><strong>IBM Qiskit Advocate [Tier 02]</strong> and mentor at IBM Qiskit Global Summer School 2026</li>
+        <li><strong>IBM Certified</strong> Quantum Computation using Qiskit v2.X Developer</li>
+        <li>Mentor, <strong>IBM Quantum QAMP 2026</strong></li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:sumitchongder960@gmail.com"><svg width="17" height="17" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+        <a class="btn btn-line" href="assets/Sumit_Tapas_Chongder_CV.pdf" download><svg width="17" height="17" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
       </div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Oct 2020 – Oct 2024</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/mit_logo.png" alt="MIT Logo" height="30"/>
-        </span>
-        <h3>
-          B.Tech, Computer Science &amp; Engineering 
-          <span class="tl-org">· MIT Art, Design and Technology University</span>
-        </h3>
-        <!--span class="org-badge">MIT</span><h3>B.Tech, Computer Science &amp; Engineering <span class="tl-org">· MIT Art, Design and Technology University</span></h3-->
-        <ul><li>CGPA 8.92 — Rank Holder</li></ul>
-      </div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">2018 – 2020</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/pace_logo.png" alt="Pace Logo" height="30"/>
-        </span>
-        <h3>
-          Higher Secondary (Science) 
-          <span class="tl-org">· Pace Junior Science College, Maharashtra</span>
-        </h3>
-        <!--span class="org-badge">PJC</span><h3>Higher Secondary (Science) <span class="tl-org">· Pace Junior Science College, Maharashtra</span></h3-->
-        <ul><li>81.69%</li></ul>
-      </div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">— 2018</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/xaviers_logo.jpg" alt="St. Francis High School Logo" height="30"/>
-        </span>
-        <h3>
-          Secondary School 
-          <span class="tl-org">· St. Francis High School, Maharashtra</span>
-        </h3>
-        <!--span class="org-badge">SFH</span><h3>Secondary School <span class="tl-org">· St. Francis High School, Maharashtra</span></h3-->
-        <ul><li>94% — Rank Holder</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-briefcase"/></svg>
-    <span class="tag">03</span>
-    <h2>Experience</h2>
-  </div>
-  <div class="timeline">
-
-    <div class="tl-item">
-      <div class="tl-meta">
-        <span class="tl-date">Aug 2026 – Present</span>
-        <span class="tl-loc">Jodhpur, India</span>
-      </div>
-    
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/iitj_logo.jpg" alt="IIT Jodhpur Logo" height="30"/>
-        </span>
-    
-        <h3>
-          Teaching Assistant
-          <span class="tl-org">· Indian Institute of Technology Jodhpur</span>
-        </h3>
-    
-        <ul>
-          <li>Teaching the Executive Batch in QCL7350 Quantum-Inspired Optimization Lab, covering Max-Cut, Knapsack, Vertex Cover, Graph Coloring, QKP, PUBO, adiabatic quantum computing, and QAOA.</li>
-          <li>Guiding students in translating optimization problems into computational formulations using Python and Qiskit, while developing lab materials, implementation guides, and practical exercises for reproducible experiments.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Jul 2026 – Aug 2026</span><span class="tl-loc">Remote</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/QWorld.png" alt="QWorld Logo" height="30"/>
-        </span>
-        <h3>
-          Mentor 
-          <span class="tl-org">· QWorld, QIntern 2026</span>
-        </h3>
-        <!--span class="org-badge">QW</span><h3>Mentor <span class="tl-org">· QWorld, QIntern 2026</span></h3-->
-        <ul>
-          <li>Mentoring project qi26_22, "Dynamic Entanglement-Weighted Pruning for QFL-Based Supply Chain Risk Unlearning," combining Quantum Federated Learning with machine unlearning.</li>
-          <li>Guiding use of Quantum Fisher Information for parameter sensitivity and entanglement-weighted gate pruning to balance privacy, accuracy, and efficiency.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">May 2026 – Jul 2026</span><span class="tl-loc">Remote</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/qnu_logo.png" alt="QNu Labs Logo" height="30"/>
-        </span>
-        <h3>
-          Quantum Engineer, Summer Intern 
-          <span class="tl-org">· QNu Labs</span>
-        </h3>
-        <!--span class="org-badge">QNu</span><h3>Quantum Engineer, Summer Intern <span class="tl-org">· QNu Labs</span></h3-->
-        <ul>
-          <li>Built a hierarchical ML framework for randomness-source attribution, classifying PRNG vs. TRNG/QRNG binary streams across a 4.15&nbsp;GB multi-source dataset validated with NIST SP 800-22/90B, Dieharder, and ENT.</li>
-          <li>Engineered a 64-dimensional statistical feature space (entropy, spectral, compression, autocorrelation, distributional) and an isotonic-calibrated CatBoost/XGBoost/LightGBM ensemble reaching 81.21% mean attribution confidence.</li>
-          <li>Designed the Randomness Quality Index (RQI), a composite benchmarking metric scored across 37 random number generators, with leading QRNGs reaching up to 97.48.</li>
-          <li>Applied SHAP-based explainability, identifying bz2 compression ratio and byte-transition entropy as the strongest signals separating physical from algorithmic randomness.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Dec 2025 – Jan 2026</span><span class="tl-loc">Remote</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/aqc_logo.jpeg" alt="Africa Quantum Consortium Logo" height="30"/>
-        </span>
-        <h3>
-          Mentor, Quantum Error Correction &amp; Mitigation 
-          <span class="tl-org">· Africa Quantum Consortium</span>
-        </h3>
-        <!--span class="org-badge">AQC</span><h3>Mentor, Quantum Error Correction &amp; Mitigation <span class="tl-org">· Africa Quantum Consortium</span></h3-->
-        <ul>
-          <li>Mentored 5 interns in the Pan-African Quantum Challenge on automated QEC code construction, CUDA-Q simulation, and ML decoders for topological, stabilizer, and QLDPC codes.</li>
-          <li>Co-developed a two-tier framework routing 3.3–6.2% of surface-code (d ∈ {3,5,7,11}) syndromes to PyMatching MWPM, reaching 99.81% decoding accuracy under fault-tolerant circuit-level noise.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Sep 2023 – Nov 2023</span><span class="tl-loc">Pune · Hybrid</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/fortinet_logo.png" alt="Fortinet Logo" height="30"/>
-        </span>
-        <h3>
-          Network Security Associate Intern 
-          <span class="tl-org">· Fortinet</span>
-        </h3>
-        <!--span class="org-badge">FTN</span><h3>Network Security Associate Intern <span class="tl-org">· Fortinet</span></h3-->
-        <ul>
-          <li>Applied Fortinet Certified Associate/Fundamentals cybersecurity training to analyze traffic, detect threats, and enforce multi-layer security policy across enterprise Fortinet appliances.</li>
-          <li>Investigated and responded to security incidents using Fortinet's detection and response methodology, cutting mitigation time by 35%.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">May 2023 – Jul 2023</span><span class="tl-loc">Pune · Hybrid</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/aws_logo.png" alt="AWS Logo" height="30"/>
-        </span>
-        <h3>
-          Cloud Associate Intern 
-          <span class="tl-org">· Amazon Web Services (AWS)</span>
-        </h3>
-        <!--span class="org-badge">AWS</span><h3>Cloud Associate Intern <span class="tl-org">· Amazon Web Services (AWS)</span></h3-->
-        <ul>
-          <li>Designed secure, scalable AWS infrastructure (EC2, S3, VPC) achieving 99.99% high availability with strict multi-layer network isolation.</li>
-          <li>Built automated CI/CD pipelines via CodePipeline, CloudFormation, and Lambda, cutting deployment time by 40%.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Feb 2023 – May 2023</span><span class="tl-loc">Pune · On-site</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/microsoft_logo.png" alt="Microsoft Logo" height="30"/>
-        </span>
-        <h3>
-          Software Engineer Intern 
-          <span class="tl-org">· Microsoft, Future Ready Talent</span>
-        </h3>
-        <!--span class="org-badge">MSFT</span><h3>Software Engineer Intern <span class="tl-org">· Microsoft, Future Ready Talent</span></h3-->
-        <ul>
-          <li>Built and deployed responsive web apps on Azure Static Web Apps and App Services, integrating Bot &amp; Cognitive Services for 99.9% availability.</li>
-          <li>Designed Azure Storage architectures and automated CI/CD with Azure Monitor and Application Insights, reducing downtime by 25%.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <div class="tl-meta"><span class="tl-date">Jan 2023 – Mar 2023</span><span class="tl-loc">Remote</span></div>
-      <div class="tl-body">
-        <span class="org-badge">
-          <img src="assets/ibm_logo.jpg" alt="IBM Logo" height="30"/>
-        </span>
-        <h3>
-          Data Analytics &amp; AI Intern 
-          <span class="tl-org">· IBM</span>
-        </h3>
-        <!--span class="org-badge">IBM</span><h3>Data Analytics &amp; AI Intern <span class="tl-org">· IBM</span></h3-->
-        <ul>
-          <li>Built predictive models and interactive dashboards (IBM Cognos, Tableau) for data-driven decision-making.</li>
-          <li>Trained ML models with IBM Watson for predictive analytics and NLP, and integrated them into business workflows via APIs. Named Best Intern of the Month at CodeClause during the same period for a parallel Python development internship.</li>
-        </ul>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section id="research" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-flask"/></svg>
-    <span class="tag">04</span>
-    <h2>Publications &amp; Preprints</h2>
-  </div>
-  <div class="pub-list">
-
-    <a class="pub-card featured" href="https://arxiv.org/abs/2607.16275" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:arXiv:2612.12947 · quant-ph · 2026</span>
-        <h3>Probabilistic imaginary-time evolution as a sampler for sample-based quantum diagonalization</h3>
-        <span class="pub-link">Benchmarked probabilistic imaginary-time evolution against LUCJ and SKQD for sample-based quantum diagonalization across 20–32-qubit Hubbard and molecular systems, evaluating equal-shot sampling efficiency, gate costs, and experiments on IBM Heron processors.</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://arxiv.org/abs/2608.28535" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2608.28535 · quant-ph · 2026</span>
-        <h3>Hardware-Efficient Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware</h3>
-        <span class="pub-link">Hardware-aware study of error mitigation, shot allocation, and finite-shot effects on IBM Quantum hardware under constrained execution budgets.</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://arxiv.org/abs/2608.28535" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2611.28945 · quant-ph · 2026</span>
-        <h3>Physics-based zero-day attack detection for decoy-state quantum key distribution</h3>
-        <span class="pub-link">Developed physics-based anomaly detection for decoy-state QKD, calibrating honest-device models and detecting six attack families through telemetry tests and IBM Quantum hardware experiments.</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://arxiv.org/abs/2608.17069 " target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2608.17069 · quant-ph · 2026</span>
-        <h3>Dynamic Entanglement-Weighted Pruning for Quantum Federated Unlearning in Supply-Chain Risk Prediction</h3>
-        <span class="pub-link">Entanglement-aware quantum federated unlearning achieves 0.837 accuracy and 0.907 AUROC with 16.4× faster unlearning than full retraining.</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://doi.org/10.48550/arXiv.2607.05814" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2607.05814 · quant-ph · 2026</span>
-        <h3>Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code</h3>
-        <span class="pub-link">99.81% logical accuracy routing just 3.3–6.2% of syndromes to MWPM refinement</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://doi.org/10.48550/arXiv.2606.07666" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2606.07666 · quant-ph · 2026 · Accepted, QUANCOM 2026 (Trento, Italy)</span>
-        <h3>Hardware-Aware Low-Latency Quantum Compilation with Data-Driven Lightweight Error Detection for Early Fault-Tolerant Systems</h3>
-        <span class="pub-link">Up to 68% improvement in algorithmic success probability vs. SABRE baseline · Springer proceedings</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://doi.org/10.48550/arXiv.2606.07666" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2610.35924 · quant-ph · 2026</span>
-        <h3>Spacetime Sentinels: a Qiskit game that exposes the competition between spacetime checks and magic in low-overhead quantum error detection</h3>
-        <span class="pub-link">Built an interactive spacetime-code quantum error-detection game using Qiskit, implementing syndrome checks, noisy-circuit analysis, and feedback to demonstrate low-overhead quantum error detection.</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://doi.org/10.48550/arXiv.2604.00035" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">arXiv:2604.00035 · quant-ph · 2026</span>
-        <h3>QR-SPPS: Quantum-Native Retail Supply Chain Risk Simulation via VQE, ADAPT-VQE Counterfactual Policy Ranking, and DOS-QPE Boltzmann Tail Risk Quantification</h3>
-        <span class="pub-link">First ADAPT-VQE application to counterfactual policy ranking (287× speedup)</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://doi.org/10.7759/s44389-026-00028-0" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">Cureus Journal of Computer Science · 2026</span>
-        <h3>Evaluation Framework for Centralized and Decentralized Aggregation Algorithm in Federated Systems</h3>
-        <span class="pub-link">DOI: 10.7759/s44389-026-00028-0</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-    <a class="pub-card" href="https://scholar.google.com/citations?user=2d91JncAAAAJ&hl=en" target="_blank" rel="noopener">
-      <svg class="icon pub-icon" width="22" height="22"><use href="#icon-flask"/></svg>
-      <div class="pub-text">
-        <span class="pub-venue">IJARSCT · 2024</span>
-        <h3>FEDRETAIL: A Framework for Distributed Retail Data Analysis and Learning Toward E-commerce 5.0</h3>
-        <span class="pub-link">MIT ADT University, Dept. of Computer Science and Engineering</span>
-      </div>
-      <svg class="icon pub-arrow" width="18" height="18"><use href="#icon-external"/></svg>
-    </a>
-
-  </div>
-  <a class="scholar-link" href="https://scholar.google.com/citations?user=2d91JncAAAAJ&hl=en" target="_blank" rel="noopener">Full record on Google Scholar ↗</a>
-</section>
-
-<section id="projects" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-code"/></svg>
-    <span class="tag">05</span>
-    <h2>Projects</h2>
-    <p class="section-sub">Selected from 25 public repositories on GitHub</p>
-  </div>
-
-  <div class="project-grid">
-
-    <a class="project-card" href="https://github.com/Sumitchongder/QR-SPPS" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">HPC · SQD · PITE · IBM Quantum</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>PITE-SQD: Probabilistic Imaginary-Time Evolution for Quantum Diagonalization</h3>
-      <p>Benchmarked probabilistic imaginary-time evolution against LUCJ and SKQD for sample-based quantum diagonalization across 20--32-qubit Hubbard and molecular systems, evaluating equal-shot sampling efficiency, gate costs, and experiments on IBM Heron processors.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Q-OPT" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QAOA · QKD · IBM Quantum</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Q-OPT — Quantum Network Optimization Framework</h3>
-      <p>Security-constrained QUBO framework for adaptive QKD, PQC, and QRNG network optimization, implemented with QAOA in Qiskit and validated on IBM Quantum hardware.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/spacetime-sentinels" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QEC · Qiskit · Game</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Spacetime Sentinels — Quantum Error Detection</h3>
-      <p>Interactive spacetime-code quantum error-detection game using Qiskit, with syndrome checks, noisy-circuit analysis, and feedback-based learning. Qiskit Fall Fest Winner.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/quantum-hw-aware-pipeline" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">Compilation · QEC</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Hardware-Aware Quantum Compilation &amp; QED</h3>
-      <p>Hardware-aware compilation combining simulated annealing, ILP mapping, XGBoost syndrome scheduling, cuQuantum acceleration, and IBM QPU validation for fault-tolerant systems.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/adaptive-qec-decoder" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QEC · Neural Decoding</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Adaptive Surface-Code QEC Decoder</h3>
-      <p>Adaptive surface-code decoding combining neural confidence gating with MWPM refinement to improve logical accuracy while maintaining bounded latency and CPU throughput.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Q-TRACE" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QML · QKD · Security</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Q-TRACE — Quantum Threat Detection</h3>
-      <p>Physics-informed quantum machine learning framework for zero-day threat detection in practical decoy-state QKD, benchmarking six attacks against classical baselines and IBM Quantum hardware.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Analytical-BB84-QKD-Engine" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QKD · Security</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Analytical BB84 QKD Engine</h3>
-      <p>Dual-backend Qiskit &amp; Streamlit QKD simulator with vectorized probability models, eavesdropping-detection dashboards, and automated privacy amplification. Qiskit Fall Fest Winner.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Quantum-Resistant-Module-Lattice-Cryptography" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">Post-Quantum Crypto</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Quantum-Resistant Module Lattice Cryptography</h3>
-      <p>Crypto-agile Rust wallets integrating Kyber-1024 KEM, Dilithium5 signatures, and XChaCha20-Poly1305 for quantum-safe transaction verification.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Quantum-Hyperspectral-Imaging" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QML · Imaging</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Quantum Hyperspectral Imaging (Q-HSI)</h3>
-      <p>Hybrid CNN-VQC ensemble for hyperspectral skin-lesion classification, combining classical deep learning with quantum machine learning for medical imaging.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Quantum-Phase-Space-Simulator" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">Continuous-Variable QI</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Quantum Phase Space Simulator</h3>
-      <p>Interactive CV quantum-information dashboard covering Wigner functions, density matrices, Husimi Q, GBS, and CV-QML across multiple quantum states using QuTiP, Strawberry Fields, and PennyLane.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Quantum-Secret-Sharing-Simulator" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">Quantum Protocols</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Quantum Secret Sharing Simulator</h3>
-      <p>Interactive GHZ-state Quantum Secret Sharing simulator built with Streamlit, QuTiP, Qiskit, and Plotly, demonstrating multipartite quantum communication protocols.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/dew-p-qfl-unlearning" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QFL · Privacy</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Dynamic Entanglement-Weighted Pruning for QFL Unlearning</h3>
-      <p>Quantum Federated Learning and machine unlearning framework using Quantum Fisher Information-guided, entanglement-weighted gate pruning. QWorld QIntern 2026.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Hybrid-Quantum-Classical-Algorithms" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QAOA · Optimization</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Hybrid Quantum-Classical QAOA Framework</h3>
-      <p>GPU-accelerated Qiskit Aer framework benchmarking classical optimizers for MAX-CUT QAOA through large parameter sweeps and HPC execution.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Error-Correction-in-B92-QKD-Protocol" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">QKD · Error Correction</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Error Correction in B92 QKD Protocol</h3>
-      <p>Qiskit implementation and analysis of the B92 Quantum Key Distribution protocol with classical error correction and privacy amplification post-processing.</p>
-    </a>
-
-    <a class="project-card" href="https://github.com/Sumitchongder/Decentralized-Federated-Learning" target="_blank" rel="noopener">
-      <div class="project-top"><span class="project-tag">Blockchain · FL</span><svg class="icon project-ext" width="15" height="15"><use href="#icon-external"/></svg></div>
-      <h3>Decentralized Federated Learning</h3>
-      <p>Blockchain-consensus DFL framework with secure aggregation, P2P communication, and post-quantum identity verification for privacy-preserving distributed learning.</p>
-    </a>
-
-  </div>
-</section>
-
-<section id="ip" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-lock"/></svg>
-    <span class="tag">06</span>
-    <h2>IP &amp; Patents</h2>
-    <p class="section-sub">Government of India — filed &amp; granted copyrights and patents</p>
-  </div>
-  <div class="ip-list">
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>System and Method for Quantum Phase Space Simulation of Quantum States</h3>
-      <span class="ip-meta">SW-2026023370 · Issued 22/07/2026</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>Quantum Resistant Module Lattice Cryptography System</h3>
-      <span class="ip-meta">SW-2026022888 · Issued 27/05/2026</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>Quantum Native Retail Shock Propagation and Policy Stress Simulator</h3>
-      <span class="ip-meta">SW-24574/2026-CO · Filed 25/05/2026</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>Analytical BB84 Quantum Key Distribution (QKD) Engine</h3>
-      <span class="ip-meta">SW-2026022477 · Issued 03/03/2026</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>Quantum Hyperspectral Imaging (Q-HSI) System</h3>
-      <span class="ip-meta">SW-2026022430 · Issued 27/02/2026</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>Evaluation Framework for Centralized and Decentralized Aggregation Algorithms in Federated Systems</h3>
-      <span class="ip-meta">SW-19383/2024 · Issued 04/06/2024</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>HyperML: Accelerating AI with Advanced Automation Framework</h3>
-      <span class="ip-meta">SW-19271/2024 · Issued 02/06/2024</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>GNN: Graphical Neural Network System</h3>
-      <span class="ip-meta">SW-19268/2024 · Issued 01/06/2024</span>
-    </div>
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>DFL: Decentralized Federated Learning System</h3>
-      <span class="ip-meta">SW-19267/2024 · Issued 01/06/2024</span>
-    </div>
-    <!--<div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>EcoRewards: An Online Platform for Recycling Paper Waste and Earning Rewards</h3>
-      <span class="ip-meta">SW-19420/2024 · Issued 01/06/2024</span>
-    </div>-->
-    <div class="ip-item">
-      <svg class="icon ip-icon" width="18" height="18"><use href="#icon-lock"/></svg>
-      <h3>FEDRETAIL: Federated Retail Data Analysis and Learning Framework</h3>
-      <span class="ip-meta">SW-18815/2024 · Issued 11/03/2024</span>
-    </div>
-  </div>
-</section>
-
-<section id="skills" class="section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-cpu"/></svg>
-    <span class="tag">07</span>
-    <h2>Skills &amp; Recognition</h2>
-  </div>
-
-  <div class="skills-grid">
-    <div class="skill-col">
-      <svg class="icon skill-icon" width="24" height="24"><use href="#icon-code"/></svg>
-      <h4>Programming</h4>
-      <div class="pill-row">
-        <span class="pill">Python</span><span class="pill">CUDA-Q</span><span class="pill">Rust</span><span class="pill">C++</span><span class="pill">SQL</span>
-      </div>
-    </div>
-    <div class="skill-col">
-      <svg class="icon skill-icon" width="24" height="24"><use href="#icon-atom"/></svg>
-      <h4>Quantum Frameworks</h4>
-      <div class="pill-row">
-        <span class="pill">Qiskit</span><span class="pill">PennyLane</span><span class="pill">Strawberry Fields</span><span class="pill">QuTiP</span><span class="pill">Cirq</span>
-      </div>
-    </div>
-    <div class="skill-col">
-      <svg class="icon skill-icon" width="24" height="24"><use href="#icon-cpu"/></svg>
-      <h4>Machine Learning</h4>
-      <div class="pill-row">
-        <span class="pill">TensorFlow</span><span class="pill">PyTorch</span><span class="pill">Scikit-learn</span><span class="pill">Keras</span><span class="pill">NumPy</span><span class="pill">Pandas</span>
-      </div>
-    </div>
-    <div class="skill-col">
-      <svg class="icon skill-icon" width="24" height="24"><use href="#icon-cloud"/></svg>
-      <h4>Cloud &amp; DevOps</h4>
-      <div class="pill-row">
-        <span class="pill">AWS EC2/S3/Lambda</span><span class="pill">CodePipeline</span><span class="pill">Azure App Services</span><span class="pill">Azure Storage</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="cert-awards">
-    <div class="cert-block">
-      <h4>Licenses &amp; Certifications</h4>
-      <ul>
-        <li>IBM Certified Quantum Computation using Qiskit v2.X Developer - Associate — IBM, Nov 2026</li>
-        <li>Qiskit Advocate 2026 (Advanced) – IBM Quantum, Nov 2026</li> 
-        <li>Qiskit Global Summer School 2026 (Quantum Excellence) — IBM, Sep 2026</li>
-        <li>Foundations of Quantum Error Correction — IBM, Jun 2026</li>
-        <li>Integrating Quantum and High-Performance Computing — IBM, Jun 2026</li>
-        <li>General Formulation of Quantum Information — IBM, Jun 2026</li>
-        <li>Quantum Diagonalization Algorithms — IBM, Jun 2026</li>
-        <li>Quantum Chemistry, with Variational Quantum Eigensolver — IBM, Jun 2026</li>
-        <li>Quantum Machine Learning — IBM, Jun 2026</li>
-        <li>Practical Introduction to Quantum-Safe Cryptography — IBM, Jun 2026</li>
-        <li>Variational Algorithm Design — IBM, Jun 2026</li>
-        <li>Quantum Business Foundations — IBM, Jun 2026</li>
-        <li>Basics of Quantum Information — IBM, Mar 2026</li>
-        <li>QSilver — Diploma in Quantum Computing &amp; Programming, QWorld</li>
-        <li>QBronze — Diploma in Quantum Computing &amp; Programming, QWorld</li>
-        <li>AWS Academy Cloud Architecting &amp; Cloud Foundations — AWS</li>
-        <li>Fortinet Certified Associate &amp; Fundamentals — Cybersecurity, FortiGate 7.4 Operator</li>
+      <ul class="hero-social">
+        <li><a href="https://github.com/Sumitchongder" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sumit-chongder/" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=2d91JncAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a></li>
       </ul>
     </div>
-    <div class="cert-block">
-      <h4>Honors, Awards &amp; Hackathons</h4>
-      <ul>
-        <li>1st Place — IBM Qiskit Fall Fest, IIT Jodhpur Hackathon, Oct 2026</li>
-        <li>1st Place — IBM Qiskit Fall Fest, IIT Jodhpur Hackathon, Nov 2025</li>
-        <li>Top 25 (Rank 21 Worldwide) — QHack 2026, Xanadu</li>
-        <li>Top 50 (Rank 46 Worldwide) — MIT iQuHack 2026, BlueQubit × MIT</li>
-        <li>Top 40 (Rank 38 Worldwide) — Yale Peaked Hackathon 2026, BlueQubit × Yale</li>
-        <li>Rank Holder in Academics — MIT ADT University, Pune, Sep 2024</li>
-        <li>Best Intern of the Month — CodeClause, May 2023</li>
-        <li>1st Place, National Project Work Contest — Knowledge Olympiad Society Hyderabad, 2016</li>
-      </ul>
+    <figure class="portrait">
+      <img src="assets/sumit-photo.jpg" alt="Portrait of Sumit Tapas Chongder" width="720" height="720">
+      <figcaption><svg width="14" height="14" aria-hidden="true"><use href="#i-pin"/></svg>Jodhpur, India</figcaption>
+    </figure>
+  </div>
+
+  <!-- Signature: a circuit whose measurements are the headline results -->
+  <div class="wrap">
+    <figure class="circuit" id="circuit" aria-labelledby="circuit-cap">
+      <figcaption id="circuit-cap" class="circuit-cap">Selected results, read out as a five-qubit circuit</figcaption>
+      <div class="cgrid" role="list">
+        <!-- q0 -->
+        <div class="q" style="--r:1" role="listitem">
+          <span class="ql">q<sub>0</sub></span>
+          <span class="wire" aria-hidden="true"></span>
+          <span class="g c1" aria-hidden="true">H</span>
+          <span class="ctrl c2" aria-hidden="true"></span>
+          <svg class="meter" aria-hidden="true"><use href="#i-meter"/></svg>
+          <span class="cbit" aria-hidden="true"></span>
+          <p class="res"><strong>99.81% logical accuracy</strong><span>Confidence-gated neural decoder for the rotated surface code, up to distance 11</span></p>
+        </div>
+        <!-- q1 -->
+        <div class="q" style="--r:2" role="listitem">
+          <span class="ql">q<sub>1</sub></span>
+          <span class="wire" aria-hidden="true"></span>
+          <span class="targ c2" aria-hidden="true"></span>
+          <span class="g c3" aria-hidden="true">R<sub>z</sub></span>
+          <svg class="meter" aria-hidden="true"><use href="#i-meter"/></svg>
+          <span class="cbit" aria-hidden="true"></span>
+          <p class="res"><strong>Up to 68% higher success probability</strong><span>Hardware-aware compilation against the SABRE baseline, accepted at QUANCOM 2026</span></p>
+        </div>
+        <!-- q2 -->
+        <div class="q" style="--r:3" role="listitem">
+          <span class="ql">q<sub>2</sub></span>
+          <span class="wire" aria-hidden="true"></span>
+          <span class="g c1" aria-hidden="true">H</span>
+          <span class="ctrl c3" aria-hidden="true"></span>
+          <svg class="meter" aria-hidden="true"><use href="#i-meter"/></svg>
+          <span class="cbit" aria-hidden="true"></span>
+          <p class="res"><strong>1st place, two years running</strong><span>IBM Qiskit Fall Fest hackathon at IIT Jodhpur, 2025 and 2026</span></p>
+        </div>
+        <!-- q3 -->
+        <div class="q" style="--r:4" role="listitem">
+          <span class="ql">q<sub>3</sub></span>
+          <span class="wire" aria-hidden="true"></span>
+          <span class="targ c3" aria-hidden="true"></span>
+          <span class="ctrl c4" aria-hidden="true"></span>
+          <svg class="meter" aria-hidden="true"><use href="#i-meter"/></svg>
+          <span class="cbit" aria-hidden="true"></span>
+          <p class="res"><strong>Rank 21 worldwide, QHack 2026</strong><span>Also rank 38 at Yale Peaked and rank 46 at MIT iQuHack 2026</span></p>
+        </div>
+        <!-- q4 -->
+        <div class="q" style="--r:5" role="listitem">
+          <span class="ql">q<sub>4</sub></span>
+          <span class="wire" aria-hidden="true"></span>
+          <span class="g c2" aria-hidden="true">√X</span>
+          <span class="targ c4" aria-hidden="true"></span>
+          <svg class="meter" aria-hidden="true"><use href="#i-meter"/></svg>
+          <span class="cbit" aria-hidden="true"></span>
+          <p class="res"><strong>10 papers and preprints</strong><span>Plus 11 software copyright registrations with the Government of India</span></p>
+        </div>
+        <!-- CNOT links -->
+        <span class="link l-c2" aria-hidden="true"></span>
+        <span class="link l-c3" aria-hidden="true"></span>
+        <span class="link l-c4" aria-hidden="true"></span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>About</h2>
+    </header>
+    <div class="sec-body">
+      <div class="prose">
+        <p>I'm an M.Tech candidate in Quantum Technologies at IIT Jodhpur, graduating in June 2027. My work targets early fault-tolerant quantum computers: decoders that hold up under circuit-level noise, compilers that respect real device constraints, and error mitigation that earns its QPU time. I test on IBM Quantum hardware, not only in simulation.</p>
+        <p>This year I built randomness-attribution models for physical and quantum random number generators as a summer intern at QNu Labs. I'm mentoring an IBM Quantum QAMP 2026 project on choosing error-mitigation settings per circuit, and I teach the Quantum-Inspired Optimization Lab at IIT Jodhpur. Through IBM, QWorld and the Africa Quantum Consortium I have mentored students working on error correction, federated learning and quantum software.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Research focus</dt><dd>Quantum error correction and decoding, hardware-aware compilation, error mitigation, QKD and QRNG, post-quantum cryptography</dd></div>
+        <div><dt>Hardware</dt><dd>IBM Quantum Heron processors, Qiskit Runtime, CUDA-Q and cuQuantum simulation, Slurm HPC clusters</dd></div>
+        <div><dt>Currently</dt><dd>Teaching Assistant, IIT Jodhpur. Mentor, IBM Quantum QAMP 2026. IBM Qiskit Advocate [Tier 02]</dd></div>
+      </dl>
     </div>
-    <div class="cert-block">
-      <h4>Leadership &amp; Volunteering</h4>
-      <ul>
-        <li>IBM QAMP 2026 Mentor — IBM Quantum</li>
-        <li>Qiskit Advocate [Tier 02] — IBM Quantum, since Apr 2026</li>
-        <li>QGSS26 Mentor — IBM Qiskit Global Summer School 2026</li>
-        <li>Mentor — QWorld QIntern 2026</li>
-        <li>Mentor — Africa Quantum Consortium (QEM Track) 2025</li>
-        <li>Student Member, Quantum Information &amp; Computation Group, IIT Jodhpur</li>
-        <li>Campus Ambassador — Talent Battle, 2023</li>
-        <li>Student Volunteer — HelpAge India &amp; Indian Red Cross Society</li>
-      </ul>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="sec sec-wash" id="experience">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>Experience</h2>
+      <p>Quantum research, teaching and mentoring, plus earlier engineering internships at IBM, Microsoft, AWS and Fortinet.</p>
+    </header>
+    <div class="sec-body">
+      <h3 class="group-title">Quantum</h3>
+      <ol class="jobs">
+        <li class="job">
+          <div class="job-when"><time>Nov 2026 – Present</time><span>Remote</span></div>
+          <img class="logo" src="assets/ibm_logo.jpg" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Mentor <span class="org">IBM Quantum, Qiskit Advocate Mentorship Program (QAMP) 2026</span></h4>
+            <ul>
+              <li>Mentoring Q-RACE (Quantum Reliability-Aware Compilation and Execution), which predicts the best error-mitigation configuration for each circuit by comparing 24 mitigation settings at equal QPU cost.</li>
+              <li>Guiding the mentee through a large simulation dataset on the IIT Jodhpur HPC cluster and a pre-registered blind test on an IBM Heron processor.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>Aug 2026 – Present</time><span>Jodhpur, India</span></div>
+          <img class="logo" src="assets/iitj_logo.jpg" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Teaching Assistant <span class="org">Indian Institute of Technology Jodhpur</span></h4>
+            <ul>
+              <li>Teaching the executive batch of QCL7350, Quantum-Inspired Optimization Lab: Max-Cut, Knapsack, Vertex Cover, Graph Coloring, QKP, PUBO, adiabatic quantum computing and QAOA.</li>
+              <li>Guiding students in turning optimization problems into Python and Qiskit formulations, and writing lab materials, implementation guides and exercises for reproducible experiments.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>Jul 2026 – Aug 2026</time><span>Remote</span></div>
+          <img class="logo" src="assets/QWorld.png" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Mentor <span class="org">QWorld, QIntern 2026</span></h4>
+            <ul>
+              <li>Mentored project qi26_22, Dynamic Entanglement-Weighted Pruning for QFL-Based Supply Chain Risk Unlearning, combining quantum federated learning with machine unlearning.</li>
+              <li>Guided the use of quantum Fisher information for parameter sensitivity and entanglement-weighted gate pruning to balance privacy, accuracy and efficiency.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>May 2026 – Jul 2026</time><span>Remote</span></div>
+          <img class="logo" src="assets/qnu_logo.png" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Quantum Engineer, Summer Intern <span class="org">QNu Labs</span></h4>
+            <ul>
+              <li>Built a hierarchical ML framework for randomness-source attribution, classifying PRNG against TRNG and QRNG streams across a 4.15&nbsp;GB multi-source dataset validated with NIST SP 800-22/90B, Dieharder and ENT.</li>
+              <li>Engineered a 64-dimensional statistical feature space (entropy, spectral, compression, autocorrelation, distributional) and an isotonic-calibrated CatBoost, XGBoost and LightGBM ensemble reaching 81.21% mean attribution confidence.</li>
+              <li>Designed the Randomness Quality Index (RQI), a composite benchmark scored across 37 random number generators, with leading QRNGs reaching up to 97.48.</li>
+              <li>Used SHAP explainability to identify bz2 compression ratio and byte-transition entropy as the strongest signals separating physical from algorithmic randomness.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>Dec 2025 – Jan 2026</time><span>Remote</span></div>
+          <img class="logo logo-fill" src="assets/aqc_logo.jpeg" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Mentor, Quantum Error Correction &amp; Mitigation <span class="org">Africa Quantum Consortium</span></h4>
+            <ul>
+              <li>Mentored 5 interns in the Pan-African Quantum Challenge on automated QEC code construction, CUDA-Q simulation, and ML decoders for topological, stabilizer and QLDPC codes.</li>
+              <li>Co-developed a two-tier decoder that routes only 3.3–6.2% of surface-code syndromes (d ∈ {3, 5, 7, 11}) to PyMatching MWPM, reaching 99.81% decoding accuracy under circuit-level noise.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="group-title">Earlier engineering internships</h3>
+      <ol class="jobs">
+        <li class="job">
+          <div class="job-when"><time>Sep 2023 – Nov 2023</time><span>Pune, hybrid</span></div>
+          <img class="logo" src="assets/fortinet_logo.png" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Network Security Associate Intern <span class="org">Fortinet</span></h4>
+            <ul>
+              <li>Analyzed traffic, detected threats and enforced multi-layer security policy across enterprise Fortinet appliances.</li>
+              <li>Investigated and responded to security incidents with Fortinet's detection and response methodology, cutting mitigation time by 35%.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>May 2023 – Jul 2023</time><span>Pune, hybrid</span></div>
+          <img class="logo logo-aws" src="assets/aws_logo.png" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Cloud Associate Intern <span class="org">Amazon Web Services</span></h4>
+            <ul>
+              <li>Designed secure, scalable AWS infrastructure (EC2, S3, VPC) reaching 99.99% availability with strict multi-layer network isolation.</li>
+              <li>Built automated CI/CD pipelines with CodePipeline, CloudFormation and Lambda, cutting deployment time by 40%.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>Feb 2023 – May 2023</time><span>Pune, on-site</span></div>
+          <img class="logo" src="assets/microsoft_logo.png" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Software Engineer Intern <span class="org">Microsoft, Future Ready Talent</span></h4>
+            <ul>
+              <li>Built and deployed responsive web apps on Azure Static Web Apps and App Services, integrating Bot and Cognitive Services at 99.9% availability.</li>
+              <li>Designed Azure Storage architectures and automated CI/CD with Azure Monitor and Application Insights, reducing downtime by 25%.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time>Jan 2023 – Mar 2023</time><span>Remote</span></div>
+          <img class="logo" src="assets/ibm_logo.jpg" alt="" width="48" height="48" loading="lazy">
+          <div class="job-what">
+            <h4>Data Analytics &amp; AI Intern <span class="org">IBM</span></h4>
+            <ul>
+              <li>Built predictive models and interactive dashboards in IBM Cognos and Tableau for data-driven decisions.</li>
+              <li>Trained IBM Watson models for predictive analytics and NLP and integrated them into business workflows through APIs.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </div>
-    <div class="cert-block">
-      <h4>Languages</h4>
-      <ul>
-        <li>Bengali &amp; Hindi — Native/Bilingual</li>
-        <li>English — Professional Working Proficiency</li>
-        <li>French — Elementary</li>
-        <li>Marathi — Elementary</li>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="sec" id="research">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>Publications and preprints</h2>
+      <p>Ten papers across error correction, compilation, quantum security and quantum machine learning.</p>
+      <a class="text-link" href="https://scholar.google.com/citations?user=2d91JncAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full record on Google Scholar<svg width="14" height="14" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    </header>
+    <div class="sec-body">
+      <ol class="pubs">
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2612.12947</span><span>quant-ph, 2026</span></p>
+          <h3><a href="https://arxiv.org/abs/2612.12947" target="_blank" rel="noopener">Probabilistic imaginary-time evolution as a sampler for sample-based quantum diagonalization</a></h3>
+          <p>Benchmarks probabilistic imaginary-time evolution against LUCJ and SKQD for sample-based quantum diagonalization on 20–32 qubit Hubbard and molecular systems, comparing equal-shot sampling efficiency and gate cost, with experiments on IBM Heron processors.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2611.28945</span><span>quant-ph, 2026</span></p>
+          <h3><a href="https://arxiv.org/abs/2611.28945" target="_blank" rel="noopener">Q-TRACE: Physics-based zero-day attack detection for decoy-state quantum key distribution</a></h3>
+          <p>Calibrates honest-device models for decoy-state QKD and detects six attack families from telemetry, with experiments on IBM Quantum hardware.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2610.35924</span><span>quant-ph, 2026</span><span>with Aditya Kumar</span></p>
+          <h3><a href="https://arxiv.org/abs/2610.35924" target="_blank" rel="noopener">Spacetime Sentinels: a Qiskit game that exposes the competition between spacetime checks and magic in low-overhead quantum error detection</a></h3>
+          <p>An interactive Qiskit game built around spacetime Pauli checks, noisy-circuit analysis and syndrome feedback. Built for IBM Qiskit Fall Fest 2026, Advanced track.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2608.28535</span><span>quant-ph, 2026</span></p>
+          <h3><a href="https://arxiv.org/abs/2608.28535" target="_blank" rel="noopener">Hardware-efficient error mitigation and shot-efficient sampling on IBM Quantum hardware</a></h3>
+          <p>Studies error mitigation, shot allocation and finite-shot effects on IBM Quantum hardware under constrained execution budgets.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2608.17069</span><span>quant-ph, 2026</span></p>
+          <h3><a href="https://arxiv.org/abs/2608.17069" target="_blank" rel="noopener">Dynamic entanglement-weighted pruning for quantum federated unlearning in supply-chain risk prediction</a></h3>
+          <p>Entanglement-aware quantum federated unlearning reaching 0.837 accuracy and 0.907 AUROC, with unlearning 16.4× faster than full retraining.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2607.05814</span><span>quant-ph, 2026</span></p>
+          <h3><a href="https://doi.org/10.48550/arXiv.2607.05814" target="_blank" rel="noopener">Latency-constrained hardware-aware quantum error correction co-design with adaptive confidence-gated neural decoding for the rotated surface code</a></h3>
+          <p>99.81% logical accuracy while routing only 3.3–6.2% of syndromes to MWPM refinement.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2606.07666</span><span>quant-ph, 2026</span><span class="badge">Accepted, QUANCOM 2026, Springer</span></p>
+          <h3><a href="https://doi.org/10.48550/arXiv.2606.07666" target="_blank" rel="noopener">Hardware-aware low-latency quantum compilation with data-driven lightweight error detection for early fault-tolerant systems</a></h3>
+          <p>Up to 68% improvement in algorithmic success probability over the SABRE baseline. To appear in the QUANCOM 2026 proceedings (Trento, Italy).</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>arXiv:2604.00035</span><span>quant-ph, 2026</span></p>
+          <h3><a href="https://doi.org/10.48550/arXiv.2604.00035" target="_blank" rel="noopener">QR-SPPS: Quantum-native retail supply chain risk simulation via VQE, ADAPT-VQE counterfactual policy ranking, and DOS-QPE Boltzmann tail risk quantification</a></h3>
+          <p>First application of ADAPT-VQE to counterfactual policy ranking, with a 287× speedup.</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>Cureus Journal of Computer Science</span><span>2026</span></p>
+          <h3><a href="https://doi.org/10.7759/s44389-026-00028-0" target="_blank" rel="noopener">Evaluation framework for centralized and decentralized aggregation algorithms in federated systems</a></h3>
+          <p>DOI 10.7759/s44389-026-00028-0</p>
+        </li>
+        <li class="pub">
+          <p class="pub-meta"><span>IJARSCT</span><span>2024</span></p>
+          <h3><a href="https://scholar.google.com/citations?user=2d91JncAAAAJ&amp;hl=en" target="_blank" rel="noopener">FEDRETAIL: A framework for distributed retail data analysis and learning toward e-commerce 5.0</a></h3>
+          <p>MIT ADT University, Department of Computer Science and Engineering.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="sec sec-wash" id="projects">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>Projects</h2>
+      <p>Code behind the papers, plus simulators, course material and tools.</p>
+      <a class="text-link" href="https://github.com/Sumitchongder" target="_blank" rel="noopener">github.com/Sumitchongder<svg width="14" height="14" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    </header>
+    <div class="sec-body">
+      <div class="filters" role="group" aria-label="Filter projects by area">
+        <button class="chip" aria-pressed="true" data-filter="all">All <span>20</span></button>
+        <button class="chip" aria-pressed="false" data-filter="qec">Error correction &amp; mitigation <span>5</span></button>
+        <button class="chip" aria-pressed="false" data-filter="sec">Quantum security <span>6</span></button>
+        <button class="chip" aria-pressed="false" data-filter="qml">Quantum ML <span>4</span></button>
+        <button class="chip" aria-pressed="false" data-filter="alg">Algorithms &amp; simulation <span>7</span></button>
+      </div>
+      <ul class="projects" id="projectList">
+        <li class="proj" data-cat="alg">
+          <p class="proj-tags">SQD, PySCF, IBM Heron</p>
+          <h3><a href="https://github.com/Sumitchongder/pite-sqd" target="_blank" rel="noopener">PITE-SQD: imaginary-time sampling for quantum diagonalization</a></h3>
+          <p>Equal-shot and gate-cost benchmark of probabilistic imaginary-time evolution as a sampler for sample-based quantum diagonalization, against LUCJ and SKQD on Hubbard, N<sub>2</sub> and H<sub>2</sub>O at 20–32 qubits.</p>
+        </li>
+        <li class="proj" data-cat="alg">
+          <p class="proj-tags">Quantum PDE solvers, readout, HPC and QPU</p>
+          <h3><a href="https://github.com/Sumitchongder/aiqt-readout" target="_blank" rel="noopener">AIQT readout for quantum PDE solvers</a></h3>
+          <p>A learned-transform readout benchmarked against RSR, FSR and PODR under equal shot budgets, with a pre-registered kill test run on HPC and a QPU.</p>
+        </li>
+        <li class="proj" data-cat="qec">
+          <p class="proj-tags">Error mitigation, IBM Heron, QAMP 2026</p>
+          <h3><a href="https://github.com/Sumitchongder/Quantum-Reliability-Aware-Compilation-and-Execution" target="_blank" rel="noopener">Q-RACE: reliability-aware compilation and execution</a></h3>
+          <p>Predicts the best error-mitigation configuration for each circuit, comparing 24 settings at equal QPU cost, with a pre-registered blind test on IBM Heron. IBM Quantum QAMP 2026, as mentor.</p>
+        </li>
+        <li class="proj" data-cat="sec qml">
+          <p class="proj-tags">QKD, anomaly detection, IBM Quantum</p>
+          <h3><a href="https://github.com/Sumitchongder/Q-TRACE" target="_blank" rel="noopener">Q-TRACE: zero-day attack detection for QKD</a></h3>
+          <p>Physics-based attack detection for decoy-state QKD that needs no attack data, with provable detectability limits and BB84 with physical eavesdroppers on IBM Quantum hardware.</p>
+        </li>
+        <li class="proj" data-cat="sec alg">
+          <p class="proj-tags">QAOA, QUBO, post-quantum cryptography</p>
+          <h3><a href="https://github.com/Sumitchongder/Q-OPT" target="_blank" rel="noopener">Q-OPT: crypto-agile quantum network optimization</a></h3>
+          <p>A non-separable QUBO over shared key, compute and entropy budgets for QKD, PQC and QRNG networks, with a hard-budget digital twin and constraint-preserving XY-mixer QAOA run on IBM Quantum hardware.</p>
+        </li>
+        <li class="proj" data-cat="qec">
+          <p class="proj-tags">Error detection, spacetime codes, Qiskit</p>
+          <h3><a href="https://github.com/Sumitchongder/spacetime-sentinels" target="_blank" rel="noopener">Spacetime Sentinels</a></h3>
+          <p>A game of low-overhead quantum error detection with spacetime codes, with every score computed in Qiskit. Qiskit Fall Fest 2026 winner, Advanced track.</p>
+        </li>
+        <li class="proj" data-cat="qec">
+          <p class="proj-tags">Error mitigation, shot allocation, IBM Quantum</p>
+          <h3><a href="https://github.com/Sumitchongder/hardware-efficient-error-mitigation-ibm-quantum" target="_blank" rel="noopener">Hardware-efficient error mitigation on IBM Quantum</a></h3>
+          <p>A hardware-aware study of error mitigation and shot-efficient sampling on IBM Quantum hardware under constrained QPU budgets.</p>
+        </li>
+        <li class="proj" data-cat="qec">
+          <p class="proj-tags">Neural decoding, MWPM, surface code</p>
+          <h3><a href="https://github.com/Sumitchongder/adaptive-qec-decoder" target="_blank" rel="noopener">Adaptive surface-code QEC decoder</a></h3>
+          <p>Neural confidence gating with MWPM refinement for latency-constrained surface-code error correction, improving logical accuracy while keeping latency bounded.</p>
+        </li>
+        <li class="proj" data-cat="qec">
+          <p class="proj-tags">Compilation, error detection, cuQuantum</p>
+          <h3><a href="https://github.com/Sumitchongder/quantum-hw-aware-pipeline" target="_blank" rel="noopener">Hardware-aware quantum compilation and error detection</a></h3>
+          <p>Jointly optimizes qubit mapping, SWAP insertion and syndrome placement for early fault-tolerant systems, using simulated annealing, ILP, XGBoost scheduling and cuQuantum, validated on IBM QPUs.</p>
+        </li>
+        <li class="proj" data-cat="alg">
+          <p class="proj-tags">Ising Hamiltonian, 40 qubits, supply chains</p>
+          <h3><a href="https://arxiv.org/abs/2607.16275" target="_blank" rel="noopener">QR-SPPS: retail shock propagation and policy stress simulator</a></h3>
+          <p>An end-to-end quantum pipeline that encodes a 40-node, four-tier retail supply network as a 40-qubit Ising Hamiltonian. Code is private; the link opens the paper.</p>
+        </li>
+        <li class="proj" data-cat="sec">
+          <p class="proj-tags">Post-quantum cryptography, Rust</p>
+          <h3><a href="https://github.com/Sumitchongder/Quantum-Resistant-Module-Lattice-Cryptography" target="_blank" rel="noopener">Quantum-resistant module-lattice cryptography</a></h3>
+          <p>Kyber KEM for key exchange and Dilithium signatures combined with modern symmetric envelopes and secure wallet storage, written in Rust.</p>
+        </li>
+        <li class="proj" data-cat="sec">
+          <p class="proj-tags">QKD, Streamlit</p>
+          <h3><a href="https://github.com/Sumitchongder/Analytical-BB84-QKD-Engine" target="_blank" rel="noopener">Analytical BB84 QKD engine</a></h3>
+          <p>An interactive BB84 system in Qiskit and Streamlit with simulator and analytical turbo modes, strategy-aware QBER heatmaps, eavesdropping detection and privacy amplification. Qiskit Fall Fest winner.</p>
+        </li>
+        <li class="proj" data-cat="qml">
+          <p class="proj-tags">Federated learning, unlearning</p>
+          <h3><a href="https://github.com/Sumitchongder/dew-p-qfl-unlearning" target="_blank" rel="noopener">Entanglement-weighted pruning for QFL unlearning</a></h3>
+          <p>Quantum federated learning with machine unlearning for supply-chain risk prediction, using quantum-Fisher-information-guided, entanglement-weighted gate pruning. QWorld QIntern 2026.</p>
+        </li>
+        <li class="proj" data-cat="qml">
+          <p class="proj-tags">Hybrid CNN-VQC, medical imaging</p>
+          <h3><a href="https://github.com/Sumitchongder/Quantum-Hyperspectral-Imaging" target="_blank" rel="noopener">Quantum hyperspectral imaging (Q-HSI)</a></h3>
+          <p>Compares a classical CNN, a variational quantum classifier and a hybrid ensemble for hyperspectral skin-lesion classification.</p>
+        </li>
+        <li class="proj" data-cat="alg">
+          <p class="proj-tags">Continuous-variable QI</p>
+          <h3><a href="https://github.com/Sumitchongder/Quantum-Phase-Space-Simulator" target="_blank" rel="noopener">Quantum phase space simulator</a></h3>
+          <p>A Streamlit dashboard for Wigner functions, density matrices, Husimi Q, Gaussian boson sampling and CV-QML across 8 quantum states, built on QuTiP, Strawberry Fields and PennyLane.</p>
+        </li>
+        <li class="proj" data-cat="alg">
+          <p class="proj-tags">QAOA, GPU, HPC</p>
+          <h3><a href="https://github.com/Sumitchongder/Hybrid-Quantum-Classical-Algorithms" target="_blank" rel="noopener">Hybrid quantum-classical QAOA framework</a></h3>
+          <p>GPU-accelerated Qiskit Aer and SciPy optimizers for Max-Cut on 3-regular graphs, with depth and repetition cost sweeps.</p>
+        </li>
+        <li class="proj" data-cat="sec">
+          <p class="proj-tags">Multipartite protocols</p>
+          <h3><a href="https://github.com/Sumitchongder/Quantum-Secret-Sharing-Simulator" target="_blank" rel="noopener">Quantum secret sharing simulator</a></h3>
+          <p>A deployed GHZ-state secret sharing simulator built with Streamlit, QuTiP, Qiskit and Plotly.</p>
+        </li>
+        <li class="proj" data-cat="sec">
+          <p class="proj-tags">QKD, error correction</p>
+          <h3><a href="https://github.com/Sumitchongder/Error-Correction-in-B92-QKD-Protocol" target="_blank" rel="noopener">Error correction in the B92 QKD protocol</a></h3>
+          <p>A Qiskit implementation of B92 with classical error correction and privacy amplification post-processing.</p>
+        </li>
+        <li class="proj" data-cat="qml">
+          <p class="proj-tags">Federated learning, blockchain</p>
+          <h3><a href="https://github.com/Sumitchongder/Decentralized-Federated-Learning" target="_blank" rel="noopener">Decentralized federated learning</a></h3>
+          <p>Blockchain-consensus federated learning with secure aggregation, peer-to-peer communication and post-quantum identity verification.</p>
+        </li>
+        <li class="proj" data-cat="alg">
+          <p class="proj-tags">Teaching, QAOA, adiabatic computing</p>
+          <h3><a href="https://github.com/Sumitchongder/QCL7350-Quantum-Inspired-Optimization-Lab" target="_blank" rel="noopener">QCL7350 Quantum-Inspired Optimization Lab</a></h3>
+          <p>Course materials I maintain as Teaching Assistant at IIT Jodhpur: Max-Cut, Knapsack, graph coloring, PUBO, adiabatic computing and QAOA in Python and Qiskit.</p>
+        </li>
       </ul>
     </div>
   </div>
 </section>
 
-<section id="contact" class="section contact-section">
-  <div class="section-head">
-    <svg class="icon section-icon" width="20" height="20"><use href="#icon-mail"/></svg>
-    <span class="tag">08</span>
-    <h2>Get in Touch</h2>
+<!-- ============ RECOGNITION ============ -->
+<section class="sec" id="recognition">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>Recognition</h2>
+      <p>Awards, certifications, community roles and languages.</p>
+      <nav class="sub-nav" aria-label="Recognition sections">
+        <a href="#awards">Honors and awards</a>
+        <a href="#certs">Licenses and certifications</a>
+        <a href="#leadership">Leadership and volunteering</a>
+        <a href="#languages">Languages</a>
+      </nav>
+    </header>
+    <div class="sec-body">
+
+      <div class="block" id="awards">
+        <h3 class="block-title">Honors, awards and hackathons</h3>
+        <ol class="awards">
+          <li><span class="place">1st</span><div><strong>IBM Qiskit Fall Fest hackathon</strong><span>IIT Jodhpur</span></div><time>Oct 2026</time></li>
+          <li><span class="place">1st</span><div><strong>IBM Qiskit Fall Fest hackathon</strong><span>IIT Jodhpur</span></div><time>Nov 2025</time></li>
+          <li><span class="place">21st</span><div><strong>QHack 2026, top 25 worldwide</strong><span>Xanadu</span></div><time>2026</time></li>
+          <li><span class="place">46th</span><div><strong>MIT iQuHack 2026, top 50 worldwide</strong><span>BlueQubit and MIT</span></div><time>2026</time></li>
+          <li><span class="place">38th</span><div><strong>Yale Peaked Hackathon 2026, top 40 worldwide</strong><span>BlueQubit and Yale</span></div><time>2026</time></li>
+          <li><span class="place place-word">Rank holder</span><div><strong>Academic rank holder, B.Tech</strong><span>MIT ADT University, Pune</span></div><time>Sep 2024</time></li>
+          <li><span class="place place-word">Best intern</span><div><strong>Best Intern of the Month</strong><span>CodeClause</span></div><time>May 2023</time></li>
+          <li><span class="place">1st</span><div><strong>National Project Work Contest</strong><span>Knowledge Olympiad Society, Hyderabad</span></div><time>2016</time></li>
+        </ol>
+      </div>
+
+      <div class="block" id="certs">
+        <h3 class="block-title">Licenses and certifications <span class="count">24</span></h3>
+        <div class="cert-groups">
+          <div class="cert-group cert-ibm">
+            <div class="cert-issuer"><img src="assets/ibm_logo.jpg" alt="" width="40" height="40" loading="lazy"><h4>IBM Quantum <span>13</span></h4></div>
+            <ul class="cert-list">
+              <li class="cert-top"><div><strong>IBM Certified Quantum Computation using Qiskit v2.X Developer – Associate</strong><small>Credential ID f40b2701-1cbf-4943-909f-976dcb180f8a</small></div><time>Nov 2026</time></li>
+              <li><div><strong>Qiskit Advocate 2026</strong></div><time>Nov 2026</time></li>
+              <li><div><strong>Qiskit Global Summer School 2026, Quantum Excellence (QGSS26 Mentor)</strong></div><time>Sep 2026</time></li>
+              <li><div><strong>Integrating Quantum and High-Performance Computing</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Foundations of Quantum Error Correction</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>General Formulation of Quantum Information</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Quantum Diagonalization Algorithms</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Quantum Chemistry with Variational Quantum Eigensolver</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Quantum Machine Learning</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Practical Introduction to Quantum-Safe Cryptography</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Variational Algorithm Design</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Quantum Business Foundations</strong></div><time>Jun 2026</time></li>
+              <li><div><strong>Basics of Quantum Information</strong></div><time>Mar 2026</time></li>
+            </ul>
+          </div>
+          <div class="cert-side">
+            <div class="cert-group">
+              <div class="cert-issuer"><img src="assets/QWorld.png" alt="" width="40" height="40" loading="lazy"><h4>QWorld <span>3</span></h4></div>
+              <ul class="cert-list">
+                <li><div><strong>QCourse 581-1: Selected Topics in Quantum Science and Technologies</strong></div><time>Jul 2026</time></li>
+                <li><div><strong>QSilver, Diploma in Quantum Computing and Programming</strong></div><time>Mar 2026</time></li>
+                <li><div><strong>QBronze, Diploma in Quantum Computing and Programming</strong></div><time>Sep 2025</time></li>
+              </ul>
+            </div>
+            <div class="cert-group">
+              <div class="cert-issuer"><img src="assets/fortinet_logo.png" alt="" width="40" height="40" loading="lazy"><h4>Fortinet <span>3</span></h4></div>
+              <ul class="cert-list">
+                <li><div><strong>Fortinet Certified Associate in Cybersecurity</strong></div><time>Nov 2023</time></li>
+                <li><div><strong>Fortinet Certified Fundamentals in Cybersecurity</strong></div><time>Nov 2023</time></li>
+                <li><div><strong>FortiGate 7.4 Operator</strong></div><time>Nov 2023</time></li>
+              </ul>
+            </div>
+            <div class="cert-group">
+              <div class="cert-issuer"><img class="logo-aws" src="assets/aws_logo.png" alt="" width="40" height="40" loading="lazy"><h4>Amazon Web Services <span>2</span></h4></div>
+              <ul class="cert-list">
+                <li><div><strong>AWS Academy Graduate, Cloud Architecting</strong></div><time>Jun 2023</time></li>
+                <li><div><strong>AWS Academy Graduate, Cloud Foundations</strong></div><time>May 2023</time></li>
+              </ul>
+            </div>
+            <div class="cert-group">
+              <div class="cert-issuer cert-issuer-text"><h4>Cloud, AI and security <span>3</span></h4></div>
+              <ul class="cert-list">
+                <li><div><strong>Asia AI Odyssey Challenge</strong><small>Microsoft</small></div><time>May 2024</time></li>
+                <li><div><strong>CCSK v4.1 Foundation Training</strong><small>Cloud Security Alliance</small></div><time>Apr 2023</time></li>
+                <li><div><strong>Google Cloud Big Data and Machine Learning Fundamentals</strong><small>Google Cloud</small></div><time>Jul 2022</time></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="block" id="leadership">
+        <h3 class="block-title">Leadership and volunteering</h3>
+        <ul class="roles">
+          <li><strong>IBM Qiskit Advocate [Tier 02]</strong><span>IBM Quantum, since Apr 2026</span></li>
+          <li><strong>QAMP 2026 Mentor</strong><span>IBM Quantum</span></li>
+          <li><strong>QGSS26 Mentor</strong><span>IBM Qiskit Global Summer School 2026</span></li>
+          <li><strong>Mentor</strong><span>QWorld QIntern 2026</span></li>
+          <li><strong>Mentor, QEM track</strong><span>Africa Quantum Consortium, 2025</span></li>
+          <li><strong>Student Member</strong><span>Quantum Information &amp; Computation Group, IIT Jodhpur</span></li>
+          <li><strong>Campus Ambassador</strong><span>Talent Battle, 2023</span></li>
+          <li><strong>Student Volunteer</strong><span>HelpAge India and Indian Red Cross Society</span></li>
+        </ul>
+      </div>
+
+      <div class="block" id="languages">
+        <h3 class="block-title">Languages</h3>
+        <ul class="langs">
+          <li><strong>Bengali</strong><span>Native or bilingual</span></li>
+          <li><strong>Hindi</strong><span>Native or bilingual</span></li>
+          <li><strong>English</strong><span>Professional working</span></li>
+          <li><strong>French</strong><span>Elementary</span></li>
+          <li><strong>Marathi</strong><span>Elementary</span></li>
+        </ul>
+      </div>
+
+    </div>
   </div>
-  <p class="lead">Open to research collaborations, quantum hardware/QEC roles, and interesting problems in fault-tolerant computing.</p>
-  <div class="contact-grid">
-    <a href="mailto:sumitchongder960@gmail.com" class="contact-item">
-      <svg class="icon contact-icon" width="20" height="20"><use href="#icon-mail"/></svg>
-      <span class="contact-label">Email</span>
-      <span class="contact-value">sumitchongder960@gmail.com</span>
-    </a>
-    <a href="tel:+917738915928" class="contact-item">
-      <svg class="icon contact-icon" width="20" height="20"><use href="#icon-phone"/></svg>
-      <span class="contact-label">Phone</span>
-      <span class="contact-value">+91 77389 15928</span>
-    </a>
-    <a href="https://www.linkedin.com/in/sumit-chongder/" target="_blank" rel="noopener" class="contact-item">
-      <svg class="icon contact-icon" width="20" height="20"><use href="#icon-linkedin"/></svg>
-      <span class="contact-label">LinkedIn</span>
-      <span class="contact-value">/in/sumit-chongder</span>
-    </a>
-    <a href="https://github.com/Sumitchongder" target="_blank" rel="noopener" class="contact-item">
-      <svg class="icon contact-icon" width="20" height="20"><use href="#icon-github"/></svg>
-      <span class="contact-label">GitHub</span>
-      <span class="contact-value">@Sumitchongder</span>
-    </a>
+</section>
+
+<!-- ============ IP ============ -->
+<section class="sec sec-wash" id="ip">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>Intellectual property</h2>
+      <p>Software copyright registrations with the Copyright Office, Government of India. All 11 granted. Titles link to the code or paper.</p>
+    </header>
+    <div class="sec-body">
+      <div class="table-wrap">
+        <table class="ip-table">
+          <thead><tr><th scope="col">Work</th><th scope="col">Registration</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://github.com/Sumitchongder/Quantum-Phase-Space-Simulator" target="_blank" rel="noopener">System and Method for Quantum Phase Space Simulation of Quantum States</a></td><td class="num">SW-2026023370</td><td><span class="status">Granted</span> 22 Jul 2026</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/Quantum-Resistant-Module-Lattice-Cryptography" target="_blank" rel="noopener">Quantum Resistant Module Lattice Cryptography System</a></td><td class="num">SW-2026022888</td><td><span class="status">Granted</span> 27 May 2026</td></tr>
+            <tr><td><a href="https://arxiv.org/abs/2607.16275" target="_blank" rel="noopener">Quantum Native Retail Shock Propagation and Policy Stress Simulator</a></td><td class="num">SW-2026023601</td><td><span class="status">Granted</span></td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/Analytical-BB84-QKD-Engine" target="_blank" rel="noopener">Analytical BB84 Quantum Key Distribution (QKD) Engine</a></td><td class="num">SW-2026022477</td><td><span class="status">Granted</span> 3 Mar 2026</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/Quantum-Hyperspectral-Imaging" target="_blank" rel="noopener">Quantum Hyperspectral Imaging (Q-HSI) System</a></td><td class="num">SW-2026022430</td><td><span class="status">Granted</span> 27 Feb 2026</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/Evaluation-Framework-for-Centralized-and-Decentralized-Aggregation-Algorithms-in-Federated-Systems" target="_blank" rel="noopener">Evaluation Framework for Centralized and Decentralized Aggregation Algorithms in Federated Systems</a></td><td class="num">SW-19383/2024</td><td><span class="status">Granted</span> 4 Jun 2024</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/AutoML-with-Hyperparameter-Tuning" target="_blank" rel="noopener">HyperML: Accelerating AI with Advanced Automation Framework</a></td><td class="num">SW-19271/2024</td><td><span class="status">Granted</span> 2 Jun 2024</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/EcoRewards" target="_blank" rel="noopener">EcoRewards: An Online Platform for Recycling Paper Waste and Earning Rewards</a></td><td class="num">SW-19420/2024</td><td><span class="status">Granted</span> 1 Jun 2024</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/Graphical-Neural-Network" target="_blank" rel="noopener">GNN: Graphical Neural Network System</a></td><td class="num">SW-19268/2024</td><td><span class="status">Granted</span> 1 Jun 2024</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/Decentralized-Federated-Learning" target="_blank" rel="noopener">DFL: Decentralized Federated Learning System</a></td><td class="num">SW-19267/2024</td><td><span class="status">Granted</span> 1 Jun 2024</td></tr>
+            <tr><td><a href="https://github.com/Sumitchongder/FEDRETAIL-Framework" target="_blank" rel="noopener">FEDRETAIL: Federated Retail Data Analysis and Learning Framework</a></td><td class="num">SW-18815/2024</td><td><span class="status">Granted</span> 11 Mar 2024</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
   </div>
-  <a href="mailto:sumitchongder960@gmail.com" class="btn btn-primary magnetic contact-cta">Let's Build the Quantum Future — Say Hello</a>
+</section>
+
+<!-- ============ EDUCATION & SKILLS ============ -->
+<section class="sec" id="education">
+  <div class="wrap sec-grid">
+    <header class="sec-head">
+      <h2>Education</h2>
+    </header>
+    <div class="sec-body">
+      <ol class="edu">
+        <li>
+          <img class="logo" src="assets/iitj_logo.jpg" alt="" width="48" height="48" loading="lazy">
+          <div><h3>M.Tech, Quantum Technologies</h3><p>Indian Institute of Technology Jodhpur</p></div>
+          <p class="edu-score"><strong>CGPA 9.25</strong>Rank holder</p>
+          <time>Jul 2025 – Jun 2027</time>
+        </li>
+        <li>
+          <img class="logo" src="assets/mit_logo.png" alt="" width="48" height="48" loading="lazy">
+          <div><h3>B.Tech, Computer Science and Engineering</h3><p>MIT Art, Design and Technology University, Pune</p></div>
+          <p class="edu-score"><strong>CGPA 8.92</strong>Rank holder</p>
+          <time>Oct 2020 – Oct 2024</time>
+        </li>
+        <li>
+          <img class="logo logo-fill" src="assets/pace_logo.png" alt="" width="48" height="48" loading="lazy">
+          <div><h3>Higher Secondary, Science</h3><p>Pace Junior Science College, Maharashtra</p></div>
+          <p class="edu-score"><strong>81.69%</strong></p>
+          <time>2018 – 2020</time>
+        </li>
+        <li>
+          <img class="logo" src="assets/xaviers_logo.jpg" alt="" width="48" height="48" loading="lazy">
+          <div><h3>Secondary School</h3><p>St. Francis High School, Maharashtra</p></div>
+          <p class="edu-score"><strong>94%</strong>Rank holder</p>
+          <time>2018</time>
+        </li>
+      </ol>
+
+      <h3 class="group-title skills-title" id="skills">Skills</h3>
+      <dl class="skills">
+        <div><dt>Quantum methods</dt><dd>Surface and QLDPC codes, MWPM and neural decoding, ZNE and other error mitigation, QAOA, VQE and ADAPT-VQE, sample-based quantum diagonalization, QKD (BB84, B92, decoy-state), QRNG testing, post-quantum cryptography</dd></div>
+        <div><dt>Quantum frameworks</dt><dd>Qiskit, Qiskit Runtime, Qiskit Aer, CUDA-Q, cuQuantum, PyMatching, PennyLane, Strawberry Fields, QuTiP, Cirq</dd></div>
+        <div><dt>Languages</dt><dd>Python, C++, Rust, CUDA-Q, SQL</dd></div>
+        <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, CatBoost, LightGBM, SHAP, NumPy, pandas</dd></div>
+        <div><dt>Cloud and HPC</dt><dd>AWS (EC2, S3, Lambda, CodePipeline), Azure App Services and Storage, Slurm clusters, CI/CD</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's work on fault-tolerant quantum computing together.</h2>
+    <p class="contact-lede">I'm open to quantum engineering, error-correction and QPU software roles, and to research collaborations. The fastest way to reach me is email.</p>
+    <div class="contact-email">
+      <a class="btn btn-primary btn-lg" href="mailto:sumitchongder960@gmail.com"><svg width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg>sumitchongder960@gmail.com</a>
+      <button class="btn btn-line btn-lg" id="copyEmail" data-email="sumitchongder960@gmail.com">Copy email</button>
+      <span class="copy-note" id="copyNote" role="status" aria-live="polite"></span>
+    </div>
+    <ul class="contact-list">
+      <li><a href="tel:+917738915928"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Phone</span>+91 77389 15928</a></li>
+      <li><a href="https://www.linkedin.com/in/sumit-chongder/" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span>/in/sumit-chongder</a></li>
+      <li><a href="https://github.com/Sumitchongder" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span>@Sumitchongder</a></li>
+      <li><a href="https://scholar.google.com/citations?user=2d91JncAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-scholar"/></svg><span>Google Scholar</span>Publications</a></li>
+    </ul>
+  </div>
 </section>
 
 </main>
 
-<footer>
-  <p>Designed &amp; built by Sumit Tapas Chongder · © <span id="year"></span></p>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>© <span id="year">2026</span> Sumit Tapas Chongder</p>
+    <p>Last updated December 2026</p>
+    <a href="#top">Back to top</a>
+  </div>
 </footer>
 
 <script src="script.js"></script>
